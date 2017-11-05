@@ -1,0 +1,355 @@
+\begin{thebibliography}{99}
+
+\RBibitem{1}
+\by А.\,С.~Холево
+\book Введение в квантовую теорию информации
+\publaddr М.
+\publ МЦНМО
+\yr 2002
+
+\Bibitem{2}
+\by M.\,A.~Nielsen, I.\,L.~Chuang
+\book Quantum computation and quantum information
+\publaddr Cambridge
+\publ Cambridge Univ. Press
+\yr 2000
+\totalpages 100
+
+\Bibitem{3}
+\by E.\,A.~Carlen, E.\,H.~Lieb
+\paper A Minkowsky type trace inequality and strong subadditivity
+of quantum entropy
+\inbook Differential operators and spectral theory
+\serial Lecture Notes in Math.
+\proc Proc. Int. Conference
+\procinfo New York, October 18--25
+\bookinfo Amer. Math. Soc. Transl. (2)
+\publ Amer. Math. Soc.
+\publaddr Providence, RI
+\vol 189
+\yr 1999
+\pages 59--68
+
+\RBibitem{4}
+\by П.~Эгельстаф, Дж.~Ринг
+\paper Экспериментальные данные в критической области
+\inbook Физика простых жидкостей
+\bookvol 2
+\eds Г.~Темперли, Дж.~Роулинсон, Дж.~Рашбрук
+\pages 231--274
+\publ Мир
+\publaddr М.
+\yr 1973
+
+\Bibitem{5}
+\by G.~Pisier
+\book Non-commutative vector valued $L_p$-spaces and completely
+$p$-summing maps
+\serial Ast\’erisque
+\vol 247
+\publ Soci\’et\’e Math\’ematique de France
+\publaddr Paris
+\yr 1998
+
+\Bibitem{6}
+\by C.~King, M.\,B.~Ruskai
+\paper Comments on multiplicativity of maximal $p$-norms when $p=2$
+\inbook Quantum information, statistics, probability
+\ed O.~Hirota
+\publaddr Princeton, NJ
+\publ Rinton Press
+\yr 2004
+\pages 102--114
+\arxiv \href{http://arXiv.org/quant-ph/0401026}
+{quant-ph/\allowbreak0401026}
+
+\Bibitem{7}
+\by P.~Grozman, D.~Leites
+\paper Lie superalgebras of supermatrices of complex size.
+Their generalizations and related integrable systems
+\eds E.~Ram\’ irez de Arellano, M.~Shapiro, L.~Tovar, N.~Vasilevski
+\inbook Complex Analysis and Related Topics
+\proc Proc. Internatnl. Symp.
+\procinfo Mexico, 1996
+\publ Birkh\"auser
+\publaddr Basel
+\yr 2000
+\pages 73--105
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=1748003}
+\zmath{http://www.zentralblatt-math.org/zmath/search/?an=Zbl 0996.17003}
+
+\RBibitem{8}
+\by А.\,С.~Холево
+\paper Квантовые теоремы кодирования
+\jour УМН
+\yr 1998
+\vol 53
+\issue 6
+\pages 193--230
+\mathnet{http://mi.mathnet.ru/rus/umn91}
+
+\Bibitem{9}
+\by E.~Br\’ezin, C.~Itzykson, G.~Parisi, J.\,B.~Zuber
+\paper Planar diagrams
+\jour Comm. Math. Phys.
+\vol 59
+\issue 1
+\yr 1978
+\pages 35--51
+\crossref{http://dx.doi.org/10.1007/BF01614153}
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=0471676}
+\zmath{http://www.zentralblatt-math.org/zmath/search/?an=Zbl 0997.81548}
+\adsnasa{http://adsabs.harvard.edu/cgi-bin/bib_query?1978CMaPh..59...35B}
+
+\Bibitem{10}
+\by G.~Bennett
+\paper Schur multipliers
+\jour Duke Math.~J.
+\yr 1977
+\vol 44
+\issue 3
+\pages 603--639
+\crossref{http://dx.doi.org/10.1215/S0012-7094-77-04426-X}
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=0493490}
+\moreref
+\vol 44
+\issue 3
+\pages 603--639
+\crossref{http://dx.doi.org/10.1109/18.720553}
+
+\Bibitem{11}
+\by H.~Saller
+\eprint The Hilbert spaces for stable and unstable particles
+\arxiv \href{http://arxiv.org/hep-th/0501074}
+{hep-th/0501074}
+
+\RBibitem{12}
+\by В.\,В.~Катрахов, Ю.\,Н.~Харченко, К.\,Ю.~Тихонов
+\preprint Исследование многолинейных двумерных моделей типа Изинга
+методом корневых трансфер-матриц. \textup{I}. Трехлинейные модели
+\publaddr Владивосток
+\publ Дальнаука
+\preprintinfo Препринт \No~4 Ин-та прикл. матем. ДВО РАН
+\yr 2005
+
+\RBibitem{13}
+\by Р.~Курант, Г.~Роббинс
+\book\nofrills Что такое математика?
+\publaddr М.
+\publ МЦНМО
+\yr 2000
+
+\RBibitem{14}
+\by Ю.\,Г.~Решетняк
+\paper О теории нерегулярных кривых в $n$-мерном евклидовом пространстве
+\inbook Геометрия и приложения
+\proc Труды конференции, посвященной 70-летию В.\,А.~Топоногова
+\procinfo Новосибирск, 2000
+\finalbookinfo Тезисы докладов
+\yr 2001
+\pages 158--170
+\publ Изд-во ИМ СО РАН
+\publaddr Новосибирск
+
+\Bibitem{15}
+\by Nucci~M.\,C., Leach~P.\,G.\,L.
+\paper Jacobi’s last multiplier and the complete symmetry group of the
+Euler--Poinsot system
+\jour J.~Nonlinear Math. Phys.
+\yr 2002
+\vol 9
+\volinfo suppl.~2
+\pages 110--121
+\crossref{http://dx.doi.org/10.2991/jnmp.2002.9.s2.10}
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=1923375}
+\adsnasa{http://adsabs.harvard.edu/cgi-bin/bib_query?2002JNMP....9..110N}
+
+\Bibitem{16}
+\by Serrin~J., Zou~H.
+\paper Existence of positive solutions of the Lane--Emden systems
+\jour Atti Sem. Mat. Fis. Univ. Modena
+\yr 1998
+\vol 46
+\volinfo suppl.
+\pages 369--380
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=1645728}
+\zmath{http://www.zentralblatt-math.org/zmath/search/?an=Zbl 0917.35031}
+
+\RBibitem{17}
+\by Ю.~Ф.~Долгий, Е.~В.~Ульянов
+\paper Применение сингулярных чисел оператора монодромии для нахождения
+достаточных условий асимптотической устойчивости периодической системы
+дифференциальных уравнений с~постоянным запаздыванием
+\serial Тр. ИММ
+\yr 2007
+\vol 13
+\issue 2
+\pages 66--79
+\mathnet{http://mi.mathnet.ru/rus/timm89}
+\transl
+англ. пер.:
+\by Yu.~F.~Dolgii, E.~V.~Ul’yanov
+\paper Singular numbers of the monodromy operator and sufficient conditions
+of the asymptotic stability of periodic system of differential equations
+with fixed delay
+\jour Proceedings of the Institute of Mathematics and Mechanics
+(Supplementary issues)
+\yr 2007
+\vol 259
+\volinfo suppl.~2
+\pages S95--S110
+
+\Bibitem{18}
+\by J.~Serrin, H.~Zou
+\paper Existence of positive solutions of the Lane--Emden systems
+\jour Atti Sem. Mat. Fis. Univ. Modena
+\yr 1998
+\vol 46
+\volinfo suppl.
+\pages 369--380
+\elink \href{http://www.nnn.ru/aaa.pdf}{http://www.nnn.ru/aaa.pdf}
+\arxiv
+\href{http://arxiv.org/abs/nucl-ex/0607012}{nucl-ex/0607012}
+\Bibitem{19}
+\by B.\,I.~Abelev et al. (STAR Collab.)
+\jour Phys. Rev. Lett.
+\yr 2007
+\vol 98
+
+\issue 19
+\papernumber 192301
+\totalpages 6
+\crossref{http://dx.doi.org/10.1103/PhysRevLett.98.192301}
+\adsnasa{http://adsabs.harvard.edu/cgi-bin/bib_query?2007PhRvL..98s2301A}
+\hrarxiv{http://arxiv.org/abs/nucl-ex/0607012}
+
+\Bibitem{20}
+\by B.\,I.~Abelev et al. (STAR Collab.)
+\eprint Transverse momentum and centrality dependence of \dots
+\arxiv
+\href{http://arxiv.org/abs/nucl-ex/0607012}{nucl-ex/0607012}
+
+\RBibitem{21}
+\by Б.\,Б.~Кадомцев
+\book На пульсаре
+\yr 2001
+\publ РХД
+\publaddr Ижевск
+\publl Редакция журнала ‘‘Успехи физических наук’’
+\publaddrr М.
+\publll Информационно-издательский сектор
+\publaddrr М.
+\yr 2001
+
+\Bibitem{22}
+\by R.~Benedetti, F.~Bonsante
+\book Canonical wick rotations in 3-dimensional gravity
+\serial Mem. Amer. Math. Soc.
+\yr 2009
+\vol 198
+\serissue 926
+\totalpages viii+164
+\isbn 978-0-8218-4281-2
+
+\RBibitem{23}
+\by Г.~Бейтмен, А.~Эрдейи
+\book Таблицы интегральных преобразований
+\bookvol 1
+\voltitle Преобразования Фурье, Лапласа и Меллина
+\yr 1969
+\publ Наука
+\publaddr М.
+
+\Bibitem{24}
+\by F.\,J.~Espinoza-Beltran, et al.
+\paper Simulation of vibrational resonances of stiff AFM \dots
+\jour New J. Phys.
+\vol 11
+\issue 8
+\monthissue August
+\yr 2009
+\papernumber 083034
+\totalpages 22
+\crossref{http://dx.doi.org/10.1088/1367-2630/11/8/083034}
+
+\RBibitem{25}
+\by А.\,Н.~Колмогоров, С.\,В.~Фомин
+\book Элементы теории функций и функционального анализа
+\edition 3-е изд.
+\publ Наука
+\publaddr М.
+\yr 1972
+
+\RBibitem{26}
+\by Н.~Данфорд, Дж.~Шварц
+\book Линейные операторы
+\bookvol 2
+\voltitle Спектральная теория. Самосопряженные операторы
+в~гильбертовом пространстве
+\publ Мир
+\publaddr М.
+\yr 1966
+\miscnote Пример замечания типа \verb"\miscnote"
+\finalinfo Пример замечания типа \verb"\finalinfo"
+
+\RBibitem{27}
+\by М.\,А.~Антонец, Г.\,М.~Жислин, И.\,А.~Шерешевский
+\paperinfo Дополнение к кн.
+\byy К.~Йоргенс, И.~Вайдман
+\inbook Спектральные свойства гамильтоновых операторов
+\yr 1976
+\publ Мир
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=0609005}
+
+\RBibitem{28}
+\by Дж.\,П.~Мэй
+\paper Геометрия итерированных пространств петель
+\paperinfo Дополнение к~кн.
+\byy Дж.~Бордман, Р.~Фогт
+\inbook Гомотопически инвариантные алгебраические структуры
+на топологических пространствах
+\publ Мир
+\publaddr М.
+\yr 1977
+\pages 267--403
+
+\RBibitem{29}
+\by В.\,А.~Успенский
+\paper О нестандартном анализе
+\paperinfo Предисловие к кн.
+\byy М.~Девис
+\inbook Прикладной нестандартный анализ
+\yr 1980
+\pages 5--21
+\publ Мир
+\publaddr М.
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=0573605}
+
+\RBibitem{30}
+\by В.\,Л.~Гинзбург
+\paperinfo Подстрочное примечание в~кн.
+\byy В.~Паули
+\inbook Теория относительности
+\bookinfo пер. с~нем.
+\ed В.\,Л.~Гинзбург
+\publ ГИТТЛ
+\publaddr М.-Л.
+\yr 1947
+\page 38
+
+\Bibitem{31}
+\by G.~Fabbri, F.~Gozzi
+\eprint Vintage Capital in the AK Growth Model: A Dynamic
+Programming Approach~-- Extended version
+\eprintinfo SSRN Working Paper,
+\href{http://ssrn.com/abstract=893784}{{\tt http://ssrn.com/abstract=893784}}
+
+\RBibitem{32}
+\by А.\,В.~Одесский
+\thesis Эллиптические алгебры
+\thesisinfo дисс. \dots\ докт. физ.-матем. наук
+\publaddr Москва
+\yr 2004
+\totalpages 127
+
+\end{thebibliography}
