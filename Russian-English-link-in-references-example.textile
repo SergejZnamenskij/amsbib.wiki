@@ -1,0 +1,29 @@
+\RBibitem{ZhiIza09}
+\by А.\,Б.~Жижченко, А.\,Д.~Изаак
+\paper Информационная система Math-Net.Ru.
+Современное состояние и перспективы развития.
+Импакт-факторы российских математических журналов
+\jour УМН
+\yr 2009
+\vol 64
+\issue 4(388)
+\pages 195--204
+\mathnet{http://mi.mathnet.ru/umn9312}
+\crossref{http://dx.doi.org/10.4213/rm9312}
+\mathscinet{http://www.ams.org/mathscinet-getitem?mr=2583580}
+\zmath{http://zbmath.org/?q=an:05665297}
+\transl
+\by A.\,B.~Zhizhchenko, A.\,D.~Izaak
+\paper The information system Math-Net.Ru. Current state and
+prospects. The impact factors of Russian mathematics journals.
+\jour Russian Math. Surveys
+\yr 2009
+\vol 64
+\issue 4
+\pages 775--784
+\crossref{http://dx.doi.org/10.1070/RM2009v064n04ABEH004638}
+\isi{http://gateway.isiknowledge.com/gateway/Gateway.cgi?
+GWVersion=2&SrcApp=PARTNER\APP&SrcAuth=LinksAMR&DestLinkType=
+FullRecord&DestApp=ALL\WOS&KeyUT=000275492400011}
+\adsnasa{http://adsabs.harvard.edu/cgi-bin/bib\query?
+2009RuMaS..64..775Z}
